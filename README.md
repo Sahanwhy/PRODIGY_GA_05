@@ -51,7 +51,7 @@ The Gram Matrix is basically a giant mathematical grid that captures all these r
 
 ---
 
-And that's it! The script just gently tweaks the pixels of your image over and over again until the Content matches your photo, and the Style (via the Gram Matrix) matches the painting. Enjoy making your AI art! 🖼️✨
+And that's it! The script just gently tweaks the pixels of your image over and over again until the Content matches your photo, and the Style (via the Gram Matrix) matches the painting. Enjoy making your AI art! 
 
 ---
 
